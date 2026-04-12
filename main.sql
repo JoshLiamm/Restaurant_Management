@@ -102,10 +102,14 @@ CREATE TABLE reviews (
 -- ============================================================
 
 -- Tài khoản mặc định (mật khẩu đã hash bằng jBCrypt: "123456")
-INSERT INTO users (username, password, full_name, role, is_active) VALUES
-('admin', '$2a$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy', 'Quản lý Nhà Hàng', 'MANAGER', 1),
-('chef01', '$2a$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy', 'Đầu bếp Minh', 'CHEF', 1),
-('customer01', '$2a$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy', 'Khách Hùng', 'CUSTOMER', 1);
+-- INSERT INTO users (username, password, full_name, role, is_active) VALUES
+-- ('admin', '$2a$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy', 'Quản lý Nhà Hàng', 'MANAGER', 1),
+-- ('chef01', '$2a$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy', 'Đầu bếp Minh', 'CHEF', 1),
+-- ('customer01', '$2a$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy', 'Khách Hùng', 'CUSTOMER', 1);
+
+-- LƯU Ý: Tài khoản mẫu được tạo tự động bởi DatabaseSeeder.java khi khởi động lần đầu.
+-- Tài khoản mẫu: admin/123456 | chef01/123456 | customer01/123456
+
 
 -- Bàn ăn mẫu
 INSERT INTO restaurant_tables (table_name, capacity, status) VALUES

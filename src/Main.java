@@ -1,4 +1,5 @@
 import presentation.AuthMenu;
+import utils.DatabaseSeeder;
 
 import java.util.Scanner;
 
@@ -8,6 +9,9 @@ import java.util.Scanner;
  */
 public class Main {
     public static void main(String[] args) {
+
+        DatabaseSeeder.seed();
+
         System.out.println("========================================");
         System.out.println("  HỆ THỐNG QUẢN LÝ NHÀ HÀNG");
         System.out.println("  Restaurant Management System v1.0");
