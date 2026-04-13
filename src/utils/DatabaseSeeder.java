@@ -12,7 +12,7 @@ public class DatabaseSeeder {
 
     public static void seed() {
         // Chỉ insert nếu chưa tồn tại (tránh chạy lại bị lỗi trùng)
-        insertUserIfNotExists("admin",      "123456", "Quản lý Nhà Hàng", "MANAGER");
+        insertUserIfNotExists("admin",      "123456", "Admin Quản lý Nhà Hàng", "MANAGER");
         insertUserIfNotExists("chef01",     "123456", "Đầu bếp Minh",     "CHEF");
         insertUserIfNotExists("customer01", "123456", "Khách Hùng",       "CUSTOMER");
     }
